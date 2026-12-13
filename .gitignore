@@ -1,0 +1,36 @@
+# Python bytecode and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.streamlit/secrets/
+
+# Local runtime database (retain schema and setup script in source control)
+safe_agent.db
+safe_agent.db-journal
+safe_agent.db-wal
+safe_agent.db-shm
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated presentation build files
+.presentation-build/
